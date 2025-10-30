@@ -28,5 +28,5 @@
 # C=2*pi*r
 # print("Ringjoone pikkus", round(C, 2))
 
-print("Tere! Olen sinu uus sõber - Python")
-nimi=input("Mis su nimi on {nimi}")
+# print("Tere! Olen sinu uus sõber - Python")
+# nimi=input("Mis su nimi on {nimi}")
